@@ -11,3 +11,7 @@ You can set a **Hotseat Duration** in minutes which will automatically count dow
 When a guest is about to be switched in to the gamepad 1 slot, they will receive a 10 second warning (so that they're not about to jump to their death!):
 
 `[ChatBot] | THE GAMEPAD WILL BE SWAPPED IN 10 SECONDS!`
+
+Sometimes guests are happy to spectate and want to be skipped by the hotseat system. They can be skipped by using the !spectate command.
+
+`[ChatBot] | MickeyUK is now spectating.`
