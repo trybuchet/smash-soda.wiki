@@ -5,7 +5,9 @@ It does this by automatically generating a batch file called **kioskbatch.bat** 
 Some applications, in particular emulators like Yuzu, require you to pass additional parameters to the application. To launch Smash Bros Ultimate automatically, for example, you would have to do something like this:
 
 **Kiosk Application Filepath**
+
 `C:\path\to\your\yuzu\application\yuzu.exe`
 
 **Kiosk Parameters**
+
 `-f -g "C:\path\to\your\smash\bros\game\Smash Bros Ultimate.nsp"`
