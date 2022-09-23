@@ -18,7 +18,7 @@ This chat command will automatically create brackets from all the available gues
 [DrPuff] vs [Osha]
 ```
 
-If you are unhappy with the generated brackets, use the **!1v1 shuffle** to randomize things:
+If you are unhappy with the generated brackets, use the `!1v1 shuffle` command to randomize things:
 
 ```
 [1v1Bot]
@@ -30,9 +30,9 @@ If you are unhappy with the generated brackets, use the **!1v1 shuffle** to rand
 [MickeyUK] vs [AlexErBest]
 ```
 
-You (and normal tier guests) can also use the command **!1v1 brackets** command whenever you want to see the current standings.
+You (and normal tier guests) can also use the command `!1v1 brackets` command whenever you want to see the current standings.
 
-When you are ready to start the tournament, use the command **!1v1 start**
+When you are ready to start the tournament, use the command `!1v1 start`
 
 ```
 [1v1Bot] The tournament has started!
@@ -44,7 +44,7 @@ This will automatically enable only 2 gamepads and assign them to the first two 
 [1v1Bot] | ROUND 1 | [Irish] vs [DrPuff]
 ```
 
-Admins and moderators will have to tell the 1v1 bot who won with the **!1v1 win** command, putting the player/pad number after it. For example, if DrPuff wins, the command would be: **!1v1 win 2**
+Admins and moderators will have to tell the 1v1 bot who won with the `!1v1 win` command, putting the player/pad number after it. For example, if DrPuff wins, the command would be: `!1v1 win 2`
 
 ```
 [1v1Bot] | ROUND 1 | [Irish] wins!
@@ -81,7 +81,7 @@ If a guest has already left when their match comes up, the 1v1 bot will randomly
 [Altearis] will substitute!
 ```
 
-If a substitute can't be found, or if there is any other problem with the tournament, it will automatically be stopped. You can also use the chat command **!1v1 stop** to stop the tournament.
+If a substitute can't be found, or if there is any other problem with the tournament, it will automatically be stopped. You can also use the chat command `!1v1 stop` to stop the tournament.
 
 ```
 [1v1Bot] The tournament has been stopped!
@@ -103,7 +103,7 @@ This chat command will automatically create brackets from all the available gues
 [AlexErBest] & [Altearis] vs [DrPuff] vs [Osha]
 ```
 
-If you are unhappy with the generated brackets, use the **!2v2 shuffle** to randomize things:
+If you are unhappy with the generated brackets, use the `!2v2 shuffle` command to randomize things:
 
 ```
 [2v2Bot]
@@ -113,9 +113,9 @@ If you are unhappy with the generated brackets, use the **!2v2 shuffle** to rand
 [RefffiK] & [Osha] vs [MickeyUK] & [AlexErBest]
 ```
 
-You (and normal tier guests) can also use the command **!2v2 brackets** command whenever you want to see the current standings.
+You (and normal tier guests) can also use the command `!2v2 brackets` command whenever you want to see the current standings.
 
-When you are ready to start the tournament, use the command **!2v2 start**
+When you are ready to start the tournament, use the command `!2v2 start`
 
 ```
 [2v2Bot] The tournament has started!
@@ -127,7 +127,7 @@ This will automatically enable only 4 gamepads and assign them to the first two 
 [2v2Bot] | ROUND 1 | [RefffiK] & [Osha] vs [MickeyUK] & [AlexErBest]
 ```
 
-Admins and moderators will have to tell the 2v2 bot who won with the **!2v2 win** command, putting the player/pad number after it. For example, if team 2 wins, the command would be: **!2v2 win 2**
+Admins and moderators will have to tell the 2v2 bot who won with the `!2v2 win` command, putting the player/pad number after it. For example, if team 2 wins, the command would be: `!2v2 win 2`
 
 ```
 [2v2Bot] | ROUND 1 | [MickeyUK] & [AlexErBest] won!
@@ -161,7 +161,7 @@ If a guest has already left when their match comes up, the 2v2 bot will randomly
 [RefffiK] will substitute!
 ```
 
-If a substitute can't be found, or if there is any other problem with the tournament, it will automatically be stopped. You can also use the chat command **!2v2 stop** to stop the tournament.
+If a substitute can't be found, or if there is any other problem with the tournament, it will automatically be stopped. You can also use the chat command `!2v2 stop` to stop the tournament.
 
 ```
 [2v2Bot] The tournament has been stopped!
@@ -175,7 +175,7 @@ King of the Hill is a fun way of organizing 1v1s, where the winner stays on whil
 !koth
 ```
 
-A guest and their neighbouring guest in the guest list will be selected at random to play first. If you are unhappy with the selected guests, you can use the command: **!koth shuffle**
+A guest and their neighbouring guest in the guest list will be selected at random to play first. If you are unhappy with the selected guests, you can use the command: `!koth shuffle`
 
 ```
 [KOTHBot] | [Irish] vs [Osha]
@@ -183,15 +183,15 @@ A guest and their neighbouring guest in the guest list will be selected at rando
 
 A guest and their neighbouring guest in the guest list will be selected at random to play first. Guests will automatically be swapped in to their respective gamepads.
 
-If you are unhappy with the selected guests, you can use the command: **!koth shuffle**
+If you are unhappy with the selected guests, you can use the command: `!koth shuffle`
 
 If a guest queued up to fight leaves, they will automatically be substituted for then next available guest.
 
-The KOTHBot will just keep looping the guest list until told to stop with the command: **!koth stop**
+The KOTHBot will just keep looping the guest list until told to stop with the command: `!koth stop`
 
 # Leaderboard
 
-If leaderboards is enabled in (see <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments/Global-Settings">Global Settings</a>) then the tournament bots will automatically record guests' wins. Guests can use the !leaderboard command to print the leaderboard in chat:
+If leaderboards is enabled in (see <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments/Global-Settings">Global Settings</a>) then the tournament bots will automatically record guests' wins. Guests can use the `!leaderboard` command to print the leaderboard in chat:
 
 ```
 [LEADERBOARD]
