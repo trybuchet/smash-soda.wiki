@@ -14,7 +14,7 @@ This chat command will automatically create brackets from all the available gues
 --ROUND 1--
 [bigboi83] vs [MickeyUK]
 [RefffiK] vs [Irish]
-[AlexDeBest] vs [Altearis]
+[AlexErBest] vs [Altearis]
 [DrPuff] vs [Osha]
 ```
 
@@ -27,7 +27,7 @@ If you are unhappy with the generated brackets, use the **!1v1 shuffle** to rand
 [Irish] vs [DrPuff]
 [Altearis] vs [bigboi83]
 [RefffiK] vs [Osha]
-[MickeyUK] vs [AlexDeBest]
+[MickeyUK] vs [AlexErBest]
 ```
 
 You (and normal tier guests) can also use the command **!1v1 brackets** command whenever you want to see the current standings.
@@ -59,11 +59,11 @@ The 1v1 bot will then repeat this process for all the round 1 matches, then auto
 [Irish] vs [DrPuff] >> [Irish]
 [Altearis] vs [bigboi83] >> [Altearis]
 [RefffiK] vs [Osha] >> [Osha]
-[MickeyUK] vs [AlexDeBest] >> [AlexDeBest]
+[MickeyUK] vs [AlexErBest] >> [AlexErBest]
 
 --ROUND 2--
 [Irish] vs [Altearis]
-[Osha] vs [AlexDeBest]
+[Osha] vs [AlexErBest]
 ```
 
 Once all the rounds have been completed, a winner is declared and the other connected gamepads are unlocked!
@@ -100,7 +100,7 @@ This chat command will automatically create brackets from all the available gues
 
 --ROUND 1--
 [bigboi83] & [MickeyUK] vs [RefffiK] & [Irish]
-[AlexDeBest] & [Altearis] vs [DrPuff] vs [Osha]
+[AlexErBest] & [Altearis] vs [DrPuff] vs [Osha]
 ```
 
 If you are unhappy with the generated brackets, use the **!2v2 shuffle** to randomize things:
@@ -110,7 +110,7 @@ If you are unhappy with the generated brackets, use the **!2v2 shuffle** to rand
 
 --ROUND 1--
 [Irish] & [DrPuff] vs [Altearis] & [bigboi83]
-[RefffiK] & [Osha] vs [MickeyUK] & [AlexDeBest]
+[RefffiK] & [Osha] vs [MickeyUK] & [AlexErBest]
 ```
 
 You (and normal tier guests) can also use the command **!2v2 brackets** command whenever you want to see the current standings.
@@ -124,13 +124,13 @@ When you are ready to start the tournament, use the command **!2v2 start**
 This will automatically enable only 4 gamepads and assign them to the first two guests up to fight (in to their respective pads):
 
 ```
-[2v2Bot] | ROUND 1 | [RefffiK] & [Osha] vs [MickeyUK] & [AlexDeBest]
+[2v2Bot] | ROUND 1 | [RefffiK] & [Osha] vs [MickeyUK] & [AlexErBest]
 ```
 
 Admins and moderators will have to tell the 2v2 bot who won with the **!2v2 win** command, putting the player/pad number after it. For example, if team 2 wins, the command would be: **!2v2 win 2**
 
 ```
-[2v2Bot] | ROUND 1 | [MickeyUK] & [AlexDeBest] won!
+[2v2Bot] | ROUND 1 | [MickeyUK] & [AlexErBest] won!
 ```
 
 The 2v2 bot will then repeat this process for all the round 1 matches, then automatically print the brackets for the next round:
@@ -140,16 +140,16 @@ The 2v2 bot will then repeat this process for all the round 1 matches, then auto
 
 --ROUND 1--
 [Irish] & [DrPuff] vs [Altearis] & [bigboi83] >> Team 1
-[RefffiK] & [Osha] vs [MickeyUK] & [AlexDeBest] >> Team 2
+[RefffiK] & [Osha] vs [MickeyUK] & [AlexErBest] >> Team 2
 
 --ROUND 2--
-[Irish] & [DrPuff] vs [MickeyUK] & [AlexDeBest]
+[Irish] & [DrPuff] vs [MickeyUK] & [AlexErBest]
 ```
 
 Once all the rounds have been completed, a winner is declared and the other connected gamepads are unlocked!
 
 ```
-[2v2Bot] [MickeyUK] & [AlexDeBest] ARE THE WINNERS!
+[2v2Bot] [MickeyUK] & [AlexErBest] ARE THE WINNERS!
 ```
 
 If a guest has already left when their match comes up, the 2v2 bot will randomly select a guest to substitute:
@@ -157,7 +157,7 @@ If a guest has already left when their match comes up, the 2v2 bot will randomly
 ```
 [2v2Bot]
 
-[AlexDeBest] has left.
+[AlexErBest] has left.
 [RefffiK] will substitute!
 ```
 
@@ -165,4 +165,38 @@ If a substitute can't be found, or if there is any other problem with the tourna
 
 ```
 [2v2Bot] The tournament has been stopped!
+```
+
+# King of the Hill
+
+King of the Hill is a fun way of organizing 1v1s, where the winner stays on whilst the loser is swapped for the next guest in the guest list. Admins and moderators can initiate a (KOTH) tournament whilst in the Smash lobby with the command:
+
+```
+!koth
+```
+
+A guest and their neighbouring guest in the guest list will be selected at random to play first. If you are unhappy with the selected guests, you can use the command: **!koth shuffle**
+
+```
+[KOTHBot] | [Irish] vs [Osha]
+```
+
+A guest and their neighbouring guest in the guest list will be selected at random to play first. Guests will automatically be swapped in to their respective gamepads.
+
+If you are unhappy with the selected guests, you can use the command: **!koth shuffle**
+
+If a guest queued up to fight leaves, they will automatically be substituted for then next available guest.
+
+The KOTHBot will just keep looping the guest list until told to stop with the command: **!koth stop**
+
+# Leaderboard
+
+If leaderboards is enabled in the Smash Soda settings (see <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments/GlobalSettings">Global Settings</a>) then the tournament bots will automatically record guests' wins. Guests can use the !leaderboard command to print the leaderboard in chat:
+
+```
+[LEADERBOARD]
+[0] MickeyUK [32 wins]
+[1] RefffiK [28 wins]
+[2] bigboi83 [20 wins]
+[4] Altearis [17 wins]
 ```
