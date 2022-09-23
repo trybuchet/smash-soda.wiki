@@ -191,7 +191,7 @@ The KOTHBot will just keep looping the guest list until told to stop with the co
 
 # Leaderboard
 
-If leaderboards is enabled in <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments/Global-Settings">Global Settings</a> then the tournament bots will automatically record guests' wins. Guests can use the `!leaderboard` command to print the leaderboard in chat:
+If the leaderboard is enabled in <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments/Global-Settings">Global Settings</a> then the tournament bots will automatically record guests' wins. Guests can use the `!leaderboard` command to print the leaderboard in chat:
 
 ```
 [LEADERBOARD]
