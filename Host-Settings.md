@@ -18,6 +18,8 @@ C:\path\to\your\yuzu\application\yuzu.exe
 -f -g "C:\path\to\your\smash\bros\game\Smash Bros Ultimate.nsp"
 ```
 
+Admins and moderators can force the kiosk application to restart with the `!restart` command. Note that it will look for a process that matches the filename set in the filepath...so might cause problems if your kiosk application has a unique name!
+
 # Hotseat
 
 Smash Soda has a **Hotseat** setting in the **Host Settings** widget. When enabled, this will automatically swap your guests in to the gamepad 1 slot...useful for when hosting single player games!
@@ -40,7 +42,7 @@ When a guest is about to be switched in to the gamepad 1 slot, they will receive
 [ChatBot] | THE GAMEPAD WILL BE SWAPPED IN 10 SECONDS!
 ```
 
-Sometimes guests are happy to spectate and want to be skipped by the hotseat system. They can be skipped by using the !spectate command.
+Sometimes guests are happy to spectate and want to be skipped by the hotseat system. They can be skipped by using the `!spectate` command.
 
 ```
 [ChatBot] | MickeyUK is now spectating.
