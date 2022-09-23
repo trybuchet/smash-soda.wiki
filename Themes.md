@@ -8,11 +8,6 @@ Theme by: <a href="https://github.com/FlavioFS/">FlavioFS</a>
 
 ![](https://github.com/MickeyUK/SmashSoda/raw/master/github/Themes/ParsecSoda.png)
 
-# Parsec Soda
-Theme by: <a href="https://github.com/FlavioFS/">FlavioFS</a>
-
-![](https://github.com/MickeyUK/SmashSoda/raw/master/github/Themes/ParsecSoda.png)
-
 # Parsec Soda V
 Theme by: <a href="https://github.com/v6ooo/">v6ooo</a>
 
