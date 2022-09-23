@@ -195,8 +195,8 @@ If leaderboards is enabled in (see <a href="https://github.com/MickeyUK/SmashSod
 
 ```
 [LEADERBOARD]
-[0] MickeyUK [32 wins]
-[1] RefffiK [28 wins]
-[2] bigboi83 [20 wins]
+[1] MickeyUK [32 wins]
+[2] RefffiK [28 wins]
+[3] bigboi83 [20 wins]
 [4] Altearis [17 wins]
 ```
