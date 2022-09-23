@@ -2,6 +2,8 @@ When guests join your lobby you will see a set of numbers below their username. 
 
 <img src="https://github.com/MickeyUK/SmashSoda/raw/master/github/network.png">
 
+<hr>
+
 |Value|Description|
 | ----------- | ----------- |
 |**Latency**| Latency (or ping) of guest in milliseconds.
