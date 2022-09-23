@@ -18,7 +18,7 @@ C:\path\to\your\yuzu\application\yuzu.exe
 -f -g "C:\path\to\your\smash\bros\game\Smash Bros Ultimate.nsp"
 ```
 
-Admins and moderators can force the kiosk application to restart with the `!restart` command. Note that it will look for a process that matches the filename set in the filepath...so might cause problems if your kiosk application has a unique name!
+Admins and moderators can force the kiosk application to restart with the `!restart` command. Note that it will look for a process that matches the filename set in the filepath...so might cause problems if your kiosk application doesn't have aunique name!
 
 # Hotseat
 
