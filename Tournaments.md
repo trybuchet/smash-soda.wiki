@@ -1,3 +1,7 @@
+```
+THIS FEATURE IS COMING IN VERSION 3.0
+```
+
 Smash Soda has some useful new chat commands for creating and organizing tournaments in Smash Bros Ultimate. The ingame tournament option can sometimes be tough to set up with impatient Parsec guests, and lacks a 2v2 option.
 
 # 1v1
