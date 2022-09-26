@@ -1,0 +1,51 @@
+Below is a list of all the chat commands.
+
+##### General
+
+Standard guests, mods and the host can use these commands.
+
+|Command|Description|
+| ----------- | ----------- |
+|!bonk| Bonk another user on the head.
+|<b>!discord</b>| If you have set a Discord invite URL set in the Smash Soda configuration settings then this command will print it in chat.
+|!help| Show command list.
+|!ff| Drop all gamepads you're holding.
+|!mirror| Toggle mirroring of L-Stick into DPad.
+|!one| Maps all of your devices to the same gamepad.
+|!pads| Shows who's holding each gamepad.
+|!sfx| Play sound effect.
+|<b>!spectate</b>| Be skipped by hotseat and team commands
+|!swap| Replace your gamepad with another one.
+
+##### Admin / Moderator
+
+Admins, mods and the host can use these commands.
+
+|Command|Description|
+| ----------- | ----------- |
+|!ban| Ban a guest.
+|<b>!bb</b>| Press everybody's B button twice.
+|!dc| Disconnect a specific gamepad.
+|!kick| Kick user from the room.
+|!limit| Set the maximum amount of pads a guest can hold.
+|!strip| Strip gamepad from player's hand.
+|<b>!ping</b>| Returns the ping for a user.
+|!unban| Unban a guest.
+
+##### God
+
+Only the host can use these commands.
+
+|Command|Description|
+| ----------- | ----------- |
+|!gameid| Set game ID.
+|!guests| Set the amount of room slots.
+|!mic| Set the microphone volume.
+|<b>!mod</b>| You can make a user in your lobby a moderator. They will then have Admin tier privileges, having access to those commands.
+|!name| Set the room name.
+|!private| Make the room private.
+|!public| Make the room public.
+|!q| Close stream.
+|!setconfig| Apply config changes.
+|!speakers| Set speakers volume.
+|<b>!unmod</b>| Revoke moderator permissions.
