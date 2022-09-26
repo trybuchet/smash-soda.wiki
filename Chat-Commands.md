@@ -1,6 +1,6 @@
 Below is a list of all the chat commands.
 
-##### General
+## General
 
 Standard guests, mods and the host can use these commands.
 
@@ -17,7 +17,7 @@ Standard guests, mods and the host can use these commands.
 |<b>!spectate</b>| Be skipped by hotseat and team commands
 |!swap| Replace your gamepad with another one.
 
-##### Admin / Moderator
+## Admin / Moderator
 
 Admins, mods and the host can use these commands.
 
@@ -32,7 +32,7 @@ Admins, mods and the host can use these commands.
 |<b>!ping</b>| Returns the ping for a user.
 |!unban| Unban a guest.
 
-##### God
+## God
 
 Only the host can use these commands.
 
