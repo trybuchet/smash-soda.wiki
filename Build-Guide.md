@@ -48,3 +48,5 @@ If you would prefer to work in Visual Studio Code (as would I, it's lovely!) the
 `Cmake: Release`
 
 `[Visual Studio Community 2022 Release - x86_amd64]`
+
+5. Hit the play icon in the status bar to build!
