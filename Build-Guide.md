@@ -1,15 +1,12 @@
 This guide will help you set up a development environment for working on Smash Soda, should you wish to contribute to the project.
 
-## Setting up C++ Environment
+## Setting up Development Environment
 1. Download <a target="_blank" href="https://visualstudio.microsoft.com/vs/community/">Visual Studio 2022 Community Edition</a>.
 2. With the Visual Studio Installer on the Workloads tab, select `Desktop development with C++`
 3. On the Individual Components tab, search for `C++/cli`.
 4. Select `C++/CLI support for v143 build tools (latest)` and then hit download and install.
-
-## Setting up Smash Soda
-1. Clone the Master branch of this repository to somewhere on your computer.
-2. Open the ParsecSoda.sln solution in Visual Studio 2022.
-3. Now you must choose one of many paths, depending on the goals of your build. Your options are:  
+5. Clone the Master branch of this repository to somewhere on your computer.
+6. Now you must choose one of many paths, depending on the goals of your build. Your options are:  
 
    + Debug: intended for developers, creates a larger executable but that allows developers to inspect code flow.  
    + Release: intended for final use, creates a lightweight executable stripped from all unnecessary attachments.  
@@ -34,3 +31,20 @@ This guide will help you set up a development environment for working on Smash S
 | icons | The icons folder | /ParsecSoda/icons | Without this, ParsecSoda displays no icons, every button and image becomes blank. |
 | fonts | The fonts folder | /ParsecSoda/fonts | Without this, all fonts and font sizes will be wrong, degrading user experience. |
 | sfx | The sound effects folder | /ParsecSoda/sfx | These are standard sound effects. Without this, the app may crash when a sfx is played (e.g.: when blocking or kicking an user). |
+
+5. Launch `ParsecSoda.sln` in Visual Studio 2022.
+
+## Visual Studio Code
+If you would prefer to work in Visual Studio Code (as would I, it's lovely!) then follow these steps:
+1. Install the latest version of CMake with the installer (and add to environment PATH when prompted):
+<a href="https://cmake.org/download/">https://cmake.org/download/</a>
+2. Install the following extensions for VS Code:
+   + **C/C++**        by *Microsoft*
+   + **CMake**        by *twxs*
+   + **CMake Tools**  by *Microsoft*
+3. VS Code will automatically generate the files it needs for building the project.
+4. In the VS status bar you will see options for build type and the compiler. In most cases, you want to set these to:
+
+`Cmake: Release`
+
+`[Visual Studio Community 2022 Release - x86_amd64]`
