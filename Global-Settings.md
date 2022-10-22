@@ -18,4 +18,4 @@ Here you can change the [ChatBot] name for the bot messages in chat.
 
 ### Disable Leaderboard
 
-If you use the <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments">Tournaments</a> chat commands it will record your guests wins'. You can stop this feature by disabling the leaderboard.
+If you use the <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments">Tournaments</a> chat commands it will record your guests' wins. You can stop this feature by disabling the leaderboard.
