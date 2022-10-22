@@ -1,1 +1,1 @@
-Welcome to the SmashSoda wiki!
+![](https://raw.githubusercontent.com/MickeyUK/SmashSoda/master/github/github_banner.jpg)
