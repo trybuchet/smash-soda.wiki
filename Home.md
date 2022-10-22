@@ -8,4 +8,4 @@ The aim of this project is to add additional useful features, with a focus on th
 
 This is an experimental version of Parsec Soda...expect bugs! Help development by reporting [issues](https://github.com/MickeyUK/SmashSoda/issues) and contributing to the [Discussions](https://github.com/MickeyUK/SmashSoda/discussions)!
 
-### <a href="https://github.com/MickeyUK/SmashSoda/releases">DOWNLOAD LATEST VERSION HERE</a>
+<span style="font-size: 24px;"><a href="https://github.com/MickeyUK/SmashSoda/releases">DOWNLOAD LATEST VERSION HERE</a></span>
