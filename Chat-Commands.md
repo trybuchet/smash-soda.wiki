@@ -10,6 +10,7 @@ Standard guests, mods and the host can use these commands.
 |<b>!discord</b>| If you have set a Discord invite URL set in the Smash Soda configuration settings then this command will print it in chat.
 |!help| Show command list.
 |!ff| Drop all gamepads you're holding.
+|!fortune| Get a random fortune cookie.
 |!mirror| Toggle mirroring of L-Stick into DPad.
 |!one| Maps all of your devices to the same gamepad.
 |!pads| Shows who's holding each gamepad.
@@ -26,10 +27,13 @@ Admins, mods and the host can use these commands.
 |!ban| Ban a guest.
 |<b>!bb</b>| Press everybody's B button twice.
 |!dc| Disconnect a specific gamepad.
+|!extend| Extend the current hotseat guests by [n] minutes.
+|!hotseat| Toggle hotseat mode.
 |!kick| Kick user from the room.
 |!limit| Set the maximum amount of pads a guest can hold.
 |!strip| Strip gamepad from player's hand.
 |<b>!ping</b>| Returns the ping for a user.
+|<b>!pingall</b>| Returns the ping for all users.
 |!unban| Unban a guest.
 
 ## God
