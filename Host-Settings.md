@@ -49,3 +49,9 @@ Sometimes guests are happy to spectate and want to be skipped by the hotseat sys
 ```
 [HOTSEAT] | MickeyUK is now spectating.
 ```
+
+Sometimes a moderator might want to give the current hotseat guest a bit more time. They can do that with the `!extend` command, adding the number of minutes you wish to extend their time.
+
+```
+[HOTSEAT] | The current hotseat guest's time was extended by: 5 minutes
+```
