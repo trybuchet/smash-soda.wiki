@@ -22,6 +22,10 @@ Admins and moderators can force the kiosk application to restart with the `!rest
 
 # Hotseat
 
+```
+Warning: The hotseat is experimental and does stuff with virtual devices and gamepads, and so may cause your computer to crash if something goes wrong!
+`
+
 Smash Soda has a **Hotseat** setting in the **Host Settings** widget. When enabled, this will automatically swap your guests in to the gamepad 1 slot...useful for when hosting single player games!
 
 In order for the hotseat to work correctly it's important to have the one Xbox gamepad enabled, and to have it to be the slot/ID 1 (as single player games will only work with the first gamepad). If you have your own gamepad plugged up, disconnect it before enabling the gamepad.
