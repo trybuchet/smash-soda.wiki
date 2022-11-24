@@ -1,4 +1,4 @@
-Smash Soda has an easy way of granting admin permissions to users in your lobby that you trust. You can give a user the moderator by using the command `!mod`.
+Smash Soda has an easy way of granting admin permissions to users in your lobby that you trust. You can give a user the moderator role by using the command `!mod`.
 
 ```
 !mod MickeyUK
