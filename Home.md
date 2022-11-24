@@ -13,21 +13,21 @@ This is an experimental version of Parsec Soda...expect bugs! Help development b
         <td align="center">
            <a href="https://github.com/MickeyUK/SmashSoda/releases">
                <img src="https://raw.githubusercontent.com/MickeyUK/SmashSoda/master/github/Icons/download.png">
-               <h4>Download</h4>
+               <div>Download</div>
                <h6>Download latest<br>version</h6>
            </a>
         </td>
         <td align="center">
            <a href="https://github.com/MickeyUK/SmashSoda/issues">
                <img width="60px" src="https://raw.githubusercontent.com/MickeyUK/SmashSoda/master/github/Icons/fix.png">
-               <h4>Issues</h4>
+               <div>Issues</div>
                <h6>Report issues and<br>request features</h6>
            </a>
         </td>
         <td align="center">
            <a href="https://discord.gg/9ZHmwce">
                <img width="60px" src="https://raw.githubusercontent.com/MickeyUK/SmashSoda/master/github/Icons/discord.png">
-               <h4>Discord</h4>
+               <div>Discord</div>
                <h6>Join the Discord<br>community!</h6>
            </a>
         </td>
