@@ -14,6 +14,7 @@ Standard guests, mods and the host can use these commands.
 |!mirror| Toggle mirroring of L-Stick into DPad.
 |!one| Maps all of your devices to the same gamepad.
 |!pads| Shows who's holding each gamepad.
+|!ping| Returns the ping for a user.
 |!sfx| Play sound effect.
 |<b>!spectate</b>| Be skipped by hotseat and team commands
 |!swap| Replace your gamepad with another one.
@@ -25,7 +26,7 @@ Admins, mods and the host can use these commands.
 |Command|Description|
 | ----------- | ----------- |
 |!ban| Ban a guest.
-|<b>!bb</b>| Press everybody's B button twice.
+|!bb| Press everybody's B button twice.
 |!dc| Disconnect a specific gamepad.
 |!extend| Extend the current hotseat guests by [n] minutes.
 |!hotseat| Toggle hotseat mode.
@@ -33,8 +34,7 @@ Admins, mods and the host can use these commands.
 |!limit| Set the maximum amount of pads a guest can hold.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
 |!strip| Strip gamepad from player's hand.
-|<b>!ping</b>| Returns the ping for a user.
-|<b>!pingall</b>| Returns the ping for all users.
+|!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
 
 ## God
@@ -46,11 +46,11 @@ Only the host can use these commands.
 |!gameid| Set game ID.
 |!guests| Set the amount of room slots.
 |!mic| Set the microphone volume.
-|<b>!mod</b>| You can make a user in your lobby a moderator. They will then have Admin tier privileges, having access to those commands.
+|!mod| You can make a user in your lobby a moderator. They will then have Admin tier privileges, having access to those commands.
 |!name| Set the room name.
 |!private| Make the room private.
 |!public| Make the room public.
 |!q| Close stream.
 |!setconfig| Apply config changes.
 |!speakers| Set speakers volume.
-|<b>!unmod</b>| Revoke moderator permissions.
+|!unmod| Revoke moderator permissions.
