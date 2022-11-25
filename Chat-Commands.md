@@ -33,6 +33,7 @@ Admins, mods and the host can use these commands.
 |!kick| Kick user from the room.
 |!limit| Set the maximum amount of pads a guest can hold.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
+|!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!strip| Strip gamepad from player's hand.
 |!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
