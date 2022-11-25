@@ -31,6 +31,7 @@ Admins, mods and the host can use these commands.
 |!hotseat| Toggle hotseat mode.
 |!kick| Kick user from the room.
 |!limit| Set the maximum amount of pads a guest can hold.
+|!mute| Temporarily block messages from a guest if they're spamming in chat.
 |!strip| Strip gamepad from player's hand.
 |<b>!ping</b>| Returns the ping for a user.
 |<b>!pingall</b>| Returns the ping for all users.
