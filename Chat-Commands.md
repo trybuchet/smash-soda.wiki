@@ -35,9 +35,9 @@ Admins, mods and the host can use these commands.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!strip| Strip gamepad from player's hand.
+|!spot| Adds [n] of guest slots
 |!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
-|!vip| Make a guest VIP (Makes a spot for the user if room is full.)
 
 ## God
 
@@ -56,3 +56,5 @@ Only the host can use these commands.
 |!setconfig| Apply config changes.
 |!speakers| Set speakers volume.
 |!unmod| Revoke moderator permissions.
+|!unvip| Revoke VIP permissions from a guest
+|!vip| Adds VIP to guest (Makes a spot if it's full)
