@@ -37,6 +37,7 @@ Admins, mods and the host can use these commands.
 |!strip| Strip gamepad from player's hand.
 |!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
+|!vip| Make a guest VIP (Makes a spot for the user if room is full.)
 
 ## God
 
