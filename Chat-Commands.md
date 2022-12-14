@@ -36,7 +36,6 @@ Admins, mods and the host can use these commands.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!strip| Strip gamepad from player's hand.
-|!spot| Adds [n] of guest slots.
 |!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
 
