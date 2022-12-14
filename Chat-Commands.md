@@ -6,6 +6,7 @@ Standard guests, mods and the host can use these commands.
 
 |Command|Description|
 | ----------- | ----------- |
+|!8ball| Shakes the 8ball for an answer to your question.
 |!bonk| Bonk another user on the head.
 |<b>!discord</b>| If you have set a Discord invite URL set in the Smash Soda configuration settings then this command will print it in chat.
 |!help| Show command list.
