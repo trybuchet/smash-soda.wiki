@@ -57,5 +57,5 @@ Only the host can use these commands.
 |!setconfig| Apply config changes.
 |!speakers| Set speakers volume.
 |!unmod| Revoke moderator permissions.
-|!unvip| Revoke VIP permissions from a guest
-|!vip| Adds VIP to guest (Makes a spot if it's full)
+|!unvip| Revoke VIP permissions from a guest.
+|!vip| Adds VIP to a guest. (Makes a spot if it's full.)
