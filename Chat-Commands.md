@@ -53,6 +53,7 @@ Only the host can use these commands.
 |!private| Make the room private.
 |!public| Make the room public.
 |!q| Close stream.
+|!restart| Restarts the top window.
 |!setconfig| Apply config changes.
 |!speakers| Set speakers volume.
 |!unmod| Revoke moderator permissions.
