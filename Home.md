@@ -6,7 +6,7 @@ Smash Soda is a modification of [ParsecSoda](https://github.com/FlavioFS/), a to
 
 The aim of this project is to add additional useful features, with a focus on those who wish to host Super Smash Bros Ultimate.
 
-This is an experimental version of Parsec Soda...expect bugs! Help development by reporting [issues](https://github.com/MickeyUK/SmashSoda/issues) and contributing to the [Discussions](https://github.com/MickeyUK/SmashSoda/discussions)!
+This is an experimental version of Parsec Soda...expect bugs! Help development by reporting [issues](https://github.com/MickeyUK/SmashSoda/issues) and/or joining the Discord!
 
 <table>
     <tr>
