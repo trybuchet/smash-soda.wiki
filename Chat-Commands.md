@@ -27,7 +27,7 @@ Admins, mods and the host can use these commands.
 |Command|Description|
 | ----------- | ----------- |
 |!ban| Ban a guest.
-|!bb| Press everybody's B button twice.
+|!bb| Press everybody's B button twice. (VIPs can also perform this command).
 |!dc| Disconnect a specific gamepad.
 |!extend| Extend the current hotseat guests by [n] minutes.
 |!hotseat| Toggle hotseat mode.
@@ -35,6 +35,7 @@ Admins, mods and the host can use these commands.
 |!limit| Set the maximum amount of pads a guest can hold.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
+|!spot| A quick way to add [n] number of guest slots to the room.
 |!strip| Strip gamepad from player's hand.
 |!pingall| Returns the ping for all users.
 |!unban| Unban a guest.
