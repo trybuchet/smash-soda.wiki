@@ -22,6 +22,8 @@ You can mark the regulars you trust as VIPs. This allows them to join your room 
 
 VIPs can also use the `!bb` command.
 
+You can make someone a VIP with the `!vip` command:
+
 
 ```
 !vip MickeyUK
