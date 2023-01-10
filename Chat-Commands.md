@@ -29,8 +29,8 @@ Admins, mods and the host can use these commands.
 |!ban| Ban a guest.
 |!bb| Press everybody's B button twice. (VIPs can also perform this command).
 |!dc| Disconnect a specific gamepad.
-|!decrease| Decrease the current hotseat guests by [n] minutes.
-|!extend| Extend the current hotseat guests by [n] minutes.
+|!decrease| Decrease the current hotseat guest's time by [n] minutes.
+|!extend| Extend the current hotseat guest's time by [n] minutes.
 |!hotseat| Toggle hotseat mode.
 |!kick| Kick user from the room.
 |!limit| Set the maximum amount of pads a guest can hold.
