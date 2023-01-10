@@ -59,4 +59,4 @@ Only the host can use these commands.
 |!speakers| Set speakers volume.
 |!unmod| Revoke moderator permissions.
 |!unvip| Revoke VIP permissions from a guest.
-|!vip| Adds VIP to a guest. (Makes a spot if it's full.)
+|!vip| Makes a guest a VIP.
