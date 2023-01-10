@@ -1,6 +1,6 @@
 # Wait slow down, what is Parsec?
 
-Have you ever wanted to play a local multiplayer game and can't get all your buddies together in one room? Parsec is the answer! It's a free application, which lets you host games on your PC. Your friends can join with their gamepads remotely with a private link you give them, and you can all play together!
+Have you ever wanted to play a local multiplayer game and can't get all your buddies together in one room? Parsec is the answer! It's a free application, which lets you host games on your PC. Your friends can join with their gamepads remotely through a private link you give them, and you can all play together!
 
 You can sign up for a free Parsec account <a href="https://parsec.app/signup/">HERE!</a>
 
