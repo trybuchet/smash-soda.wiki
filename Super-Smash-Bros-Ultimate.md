@@ -1,10 +1,14 @@
 Smash Soda has lots of useful features for when hosting Smash Bros Ultimate!
 
-## Chat Commands
+## Press everybody's B button
 
-Smash Soda adds the `!bb` and `!restart` commands. The `!bb` command will press everybody's B button twice...useful for when you're stuck on the match results screen! The `!restart` command can restart the Yuzu emulator if it freezes up (if <a href="https://github.com/MickeyUK/SmashSoda/wiki/Host-Settings#kiosk-mode">Kiosk Mode</a> has been configured). Admins and moderators can also create tournaments quickly with the new <a href="https://github.com/MickeyUK/SmashSoda/wiki/Tournaments">Tournament</a> commands.
+Always getting stuck on the results screen because people leave quickly (or somehow keep pressing every button but B ¬_¬)? Well, now you can quickly get out of the screen with the new `!bb` command. This will automatically press the B button twice on every connected pad!
 
-See <a href="https://github.com/MickeyUK/SmashSoda/wiki/Chat-Commands">Chat Commands</a> for more information.
+## Kiosk Mode
+
+Emulators are prone to crash...this is where kiosk mode comes in! Set your lobby to run in kiosk mode, and then if the emulator/app you're hosting suddenly closes, it'll start back up again! Moderators can even force a restart with the `!restart` command.
+
+See <a href="https://github.com/Smash-Soda-Team/smash-soda/wiki/Host-Settings#kiosk-mode">Host Settings</a> for more information.
 
 ## Tournaments
 
