@@ -26,6 +26,8 @@ Admins, mods and the host can use these commands.
 
 |Command|Description|
 | ----------- | ----------- |
+|!addps| Adds a Playstation gamepad to Parsec's controller list.
+|!addxbox| Adds a new Xbox gamepad to Parsec's controller list.
 |!ban| Ban a guest.
 |!bb| Press everybody's B button twice. (VIPs can also perform this command).
 |!dc| Disconnect a specific gamepad.
@@ -34,7 +36,9 @@ Admins, mods and the host can use these commands.
 |!hotseat| Toggle hotseat mode.
 |!kick| Kick user from the room.
 |!limit| Set the maximum amount of pads a guest can hold.
+|!lockall| Locks all pads.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
+|!rc| Reconnects the gamepads.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!spot| A quick way to add [n] number of guest slots to the room.
 |!strip| Strip gamepad from player's hand.
