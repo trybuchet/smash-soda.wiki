@@ -1,1 +1,1 @@
-Wikipedia put together by MickeyUK and MicrosoftMoment
+If you would like to contribute to this Wiki, please reach out to MickeyUK!
