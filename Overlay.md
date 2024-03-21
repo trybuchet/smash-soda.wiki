@@ -11,6 +11,8 @@ https://github.com/MickeyUK/smash-soda-overlay/releases/latest
 
 Start by creating a folder called ```overlay``` in your Smash Soda directory (where the SmashSoda.exe file is). Extract the contents of overlay.zip to the overlay folder. That's it! You do not need to start the overlay application yourself, Smash Soda will automatically launch and create a link with the overlay when you host your room (when you have the overlay enabled in the ```Host Settings``` window).
 
+**IMPORTANT!** If you have been using the overlay prior to Smash Soda version 4.0.0, you will need to delete all the files inside your overlay file and download the newest version of the overlay!
+
 # Using the overlay
 
 You can customize the look and behaviour of the overlay with the new ```Overlay``` widget in Smash Soda.
