@@ -20,8 +20,17 @@ The host would use Smash Soda instead of the Parsec application to host their ga
 
 # So what is "Parsec Soda", is that the same thing as this?
 
-Smash Soda is actually built upon Parsec Soda, a brilliant tool developed by <a href="https://github.com/FlavioFS/">Flávio Freitas</a> and made open source. There is another version called "Parsec Soda V" by <a href="https://github.com/v6ooo/">v6ooo</a> that adds additional features, and Smash Soda was derived from that version.
+Smash Soda is actually built upon Parsec Soda, a brilliant tool developed by <a href="https://github.com/FlavioFS/">Flávio Freitas</a> and made open source. There is another version called "Parsec Soda V" by <a href="https://github.com/v6ooo/">v6ooo</a> that some users use, but he has since made his version private.
 
 You will see other hosts on Parsec use these different versions of Parsec Soda, so pick the one that's best for you. _Smash Soda_ and _Parsec Soda V_ are experimental versions of Parsec Soda and can be unstable. v6ooo offers no support for his version of Parsec Soda. I (<a href="https://github.com/MickeyUK">MickeyUK</a>) do offer support for my version...but expect lots of bugs! Download the original Parsec Soda if you want the most stable, simple and safe version:
 
 https://github.com/FlavioFS/ParsecSoda
+
+# Wait, I have to build it myself? Can't you just do it for me?
+
+When Parsec discontinued their arcade service, they also discontinued support for their public SDK (something Soda uses). Parsec do not want applications that still use their SDK to be closed source...but this is actually to protect the end user. Parsec can't verify developers or validate use cases of this old SDK, and so the end user might open themselves up to malicious use of their Parsec credentials with closed source projects.
+
+Smash Soda is open source, and with permission from Parsec, I have provided a build guide for Smash Soda here:
+
+https://mickeyuk.com/blog/smash-soda-build-guide
+
