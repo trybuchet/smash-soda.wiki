@@ -1,1 +1,1 @@
-If you would like to contribute to this Wiki, please reach out to MickeyUK!
+This guide is for Smash Soda 4.0.0, which will be live 21st Match 2024!
