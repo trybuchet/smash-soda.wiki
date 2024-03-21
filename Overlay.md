@@ -1,0 +1,18 @@
+# About
+If you have only one monitor, it can be difficult to chat with the guests in your room without either joining your own room on another machine or constantly alt-tabbing out of your game. That is where the overlay comes in! It attempts to show a partially transparent chat window over your game, so you can still chat with your guests. 
+
+It has some limitations, however. Games must be run in borderless mode, and some games won't like being unfocused (which will happen if the host chats with guests on the overlay). For some games, you might have to use FakeFocus, an application that forces games to think they are focused:
+https://github.com/KleberMotta/FakeFocus
+
+# Installing the Overlay Files
+The overlay is a seperate application that runs alongside Smash Soda, and needs to be installed. Download the overlay.zip file from here:
+
+https://github.com/MickeyUK/smash-soda-overlay/releases/latest
+
+Start by creating a folder called ```overlay``` in your Smash Soda directory (where the SmashSoda.exe file is). Extract the contents of overlay.zip to the overlay folder. That's it! You do not need to start the overlay application yourself, Smash Soda will automatically launch and create a link with the overlay when you host your room (when you have the overlay enabled in the ```Host Settings``` window).
+
+# Using the overlay
+
+You can customize the look and behaviour of the overlay with the new ```Overlay``` widget in Smash Soda.
+
+To toggle the chat box for chatting with your guests, you can use the shortcut key CTRL+SHIFT+C.
