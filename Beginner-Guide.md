@@ -10,6 +10,8 @@ Click the video below for more information:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mXj08nTzOaE/0.jpg)](https://www.youtube.com/watch?v=mXj08nTzOaE)
 
+Unfortunately, Parsec discontinued their Arcade service, which was a directory of publically available rooms. Thankfully, Smash Soda now uses a new service I developed called Soda Arcade! https://soda-arcade.com
+
 # ...gotcha, so what's Smash Soda?
 
 The Parsec application's built in hosting tools are...servicable, but they lack a lot of very useful features for moderating everything (especially if you want to make your room open to the public!)
