@@ -34,4 +34,4 @@ Smash Soda is open source, and with permission from Parsec, I have provided a bu
 
 https://mickeyuk.com/blog/smash-soda-build-guide
 
-Note that if Parsec will ban users they catch distributing builds of Smash Soda.
+Note that Parsec will ban users they catch distributing builds of Smash Soda.
