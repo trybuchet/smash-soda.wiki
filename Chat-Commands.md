@@ -10,6 +10,7 @@ Standard guests, mods and the host can use these commands.
 |!bonk| Bonk another user on the head.
 |!discord| If you have set a Discord invite URL set in the Smash Soda configuration settings then this command will print it in chat.
 |!help| Show command list.
+|!kb| Create custom keyboard control profiles: https://github.com/MickeyUK/smash-soda/wiki/Keyboard
 |!ff| Drop all gamepads you're holding.
 |!fortune| Get a random fortune cookie.
 |!mirror| Toggle mirroring of L-Stick into DPad.
