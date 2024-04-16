@@ -1,1 +1,1 @@
-This guide is for Smash Soda 4.0.0, which will be live 22nd Match 2024!
+This guide is for Smash Soda 4.0.0, which is almost ready...(sorry for wait!)
