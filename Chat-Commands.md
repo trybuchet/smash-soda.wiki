@@ -7,10 +7,12 @@ Standard guests, mods and the host can use these commands.
 |Command|Description|
 | ----------- | ----------- |
 |!8ball| Shakes the 8ball for an answer to your question.
+|!afk| Let everyone know you're afk.
 |!bonk| Bonk another user on the head.
 |!discord| If you have set a Discord invite URL set in the Smash Soda configuration settings then this command will print it in chat.
 |!help| Show command list.
 |!kb| Create custom keyboard control profiles: https://github.com/MickeyUK/smash-soda/wiki/Keyboard
+|!lurk| Let everybody know you're just watching.
 |!ff| Drop all gamepads you're holding.
 |!fortune| Get a random fortune cookie.
 |!mirror| Toggle mirroring of L-Stick into DPad.
@@ -19,7 +21,7 @@ Standard guests, mods and the host can use these commands.
 |!ping| Returns the ping for a user.
 |!rpg| Hail and well met, traveller! A silly little chat game.
 |!sfx| Play sound effect.
-|!spectate| Be skipped by hotseat and team commands
+|!spectate| Let everyone know you're just watching.
 |!swap| Replace your gamepad with another one.
 
 ## Admin / Moderator
