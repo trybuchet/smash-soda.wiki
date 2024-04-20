@@ -47,6 +47,7 @@ Admins, mods and the host can use these commands.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!spot| A quick way to add [n] number of guest slots to the room.
 |!strip| Strip gamepad from player's hand.
+|!stripall| Clear the owners of all the gamepads.
 |!unban| Unban a guest.
 
 ## God
