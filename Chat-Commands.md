@@ -17,6 +17,7 @@ Standard guests, mods and the host can use these commands.
 |!one| Maps all of your devices to the same gamepad.
 |!pads| Shows who's holding each gamepad.
 |!ping| Returns the ping for a user.
+|!rpg| Hail and well met, traveller! A silly little chat game.
 |!sfx| Play sound effect.
 |!spectate| Be skipped by hotseat and team commands
 |!swap| Replace your gamepad with another one.
@@ -39,7 +40,9 @@ Admins, mods and the host can use these commands.
 |!limit| Set the maximum amount of pads a guest can hold.
 |!lockall| Locks all pads.
 |!mute| Temporarily block messages from a guest if they're spamming in chat.
+|!pingall| Displays everybodys ping in chat.
 |!rc| Reconnects the gamepads.
+|!restart| Forces the game/application to restart when the room is in kiosk mode.
 |!spectate| Be skipped by hotseat and team commands or spectate other guests.
 |!spot| A quick way to add [n] number of guest slots to the room.
 |!strip| Strip gamepad from player's hand.
