@@ -38,6 +38,3 @@ Here is a full list of the buttons you can set:
 | Start |
 | LThumb |
 | RThumb |
-
-```
-NOTE: The host has the ability to disable this feature for guests in their room.
