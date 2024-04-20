@@ -19,6 +19,7 @@ Standard guests, mods and the host can use these commands.
 |!one| Maps all of your devices to the same gamepad.
 |!pads| Shows who's holding each gamepad.
 |!ping| Returns the ping for a user.
+|!rollcall| Print a list of all the players not afk, spectating or lurking.
 |!rpg| Hail and well met, traveller! A silly little chat game.
 |!sfx| Play sound effect.
 |!spectate| Let everyone know you're just watching.
@@ -30,8 +31,6 @@ Admins, mods and the host can use these commands.
 
 |Command|Description|
 | ----------- | ----------- |
-|!addps| Adds a Playstation gamepad to Parsec's controller list.
-|!addxbox| Adds a new Xbox gamepad to Parsec's controller list.
 |!ban| Ban a guest.
 |!bb| Press everybody's B button twice. (VIPs can also perform this command).
 |!dc| Disconnect a specific gamepad.
@@ -56,6 +55,8 @@ Only the host can use these commands.
 
 |Command|Description|
 | ----------- | ----------- |
+|!addps| Adds a Playstation gamepad to Parsec's controller list.
+|!addxbox| Adds a new Xbox gamepad to Parsec's controller list.
 |!gameid| Set game ID.
 |!guests| Set the amount of room slots.
 |!mic| Set the microphone volume.
