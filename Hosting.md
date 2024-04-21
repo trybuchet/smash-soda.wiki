@@ -22,7 +22,7 @@ If hosting publically on Soda Arcade, you have 2 additional fields, ```Details``
 
 ```Hotseat```: See https://github.com/MickeyUK/smash-soda/wiki/Hotseat
 
-```Kiosk Mode``` will automatically relaunch your game when closed if you have added it to your games library. Useful if you have trolls joining your room and quitting the game!
+```Kiosk Mode``` See https://github.com/MickeyUK/smash-soda/wiki/Kiosk-Mode
 
 ```Overlay```: See https://github.com/MickeyUK/smash-soda/wiki/Overlay
 
