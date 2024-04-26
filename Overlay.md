@@ -19,8 +19,8 @@ That's it! You do not need to start the overlay application yourself, Smash Soda
 
 You can customize the look and behaviour of the overlay with the new ```Overlay``` widget in Smash Soda.
 
-CTRL+SHIFT+C to toggle chat input. When history is enabled you can scroll through past messages with your mouse wheel.
+```CTRL+SHIFT+C``` to toggle chat input. When history is enabled you can scroll through past messages with your mouse wheel.
 
-CTRL+ALT+UP/DOWN will adjust the opacity.
+```CTRL+ALT+UP/DOWN``` will adjust the opacity.
 
-CTRL+SHIFT+PLUS will make everything bigger. CTRL+MINUS will shrink everything.
+```CTRL+SHIFT+PLUS``` will make everything bigger. ```CTRL+MINUS``` will shrink everything.
