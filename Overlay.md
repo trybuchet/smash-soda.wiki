@@ -19,4 +19,8 @@ That's it! You do not need to start the overlay application yourself, Smash Soda
 
 You can customize the look and behaviour of the overlay with the new ```Overlay``` widget in Smash Soda.
 
-To toggle the chat box for chatting with your guests, you can use the shortcut key CTRL+SHIFT+C.
+CTRL+SHIFT+C to toggle chat input. When history is enabled you can scroll through past messages with your mouse wheel.
+
+CTRL+ALT+UP/DOWN will adjust the opacity.
+
+CTRL+SHIFT+PLUS will make everything bigger. CTRL+MINUS will shrink everything.
