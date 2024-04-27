@@ -28,7 +28,7 @@ Copy and paste the code after the last } bracket (but do not paste it after the 
 
 Save the file after editing and the sound effects should be able to be used
 
-# Custom user entering and exiting room sound effects
+# User entering and exiting room
 Luckily this doesn't require any tedious code editing (now you know the true pain of MickeyUk's suffering)
 
 In the SFX folder (outside the custom folder) place your sound effect files and reame the files to these name exactly:
