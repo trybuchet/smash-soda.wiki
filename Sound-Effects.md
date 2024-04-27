@@ -23,7 +23,7 @@ Each of the sepereate sound effects added would look something like this:
 Copy and paste the code after the last } bracket (but do not paste it after the [ bracket or before the ] brackets as it would not be recognised by the code) and edit the code to fit the sound effect you would like to add
 
 * First line (Tag) is for the command tag (for example: !wow, !yoink)
-* Second line is the path to the file. For this just add the sound you want to use with the .wav extension part of the name
+* Second line is the path to the file. For this use the file name of the sound you want to use with the .wav extension part of the name
 * Last line is for the cooldown, this is for how long a user has to wait before the sound effect can be used again (this is measured in seconds)
 
 Save the file after editing and the sound effects should be able to be used
