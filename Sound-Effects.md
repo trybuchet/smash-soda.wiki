@@ -12,11 +12,13 @@ Open that file in notepad (right click file, open with, notepad/choose another a
 
 Each of the sepereate sound effects added would look something like this:
 
+```json
 {
   "tag": "wow",
   "path": "wow.wav",
   "cooldown": 5
 },
+```
 
 Copy and paste the code after the last } bracket (but do not paste it after the [ bracket or before the ] brackets as it would not be recognised by the code) and edit the code to fit the sound effect you would like to add
 
