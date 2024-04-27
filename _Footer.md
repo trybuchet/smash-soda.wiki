@@ -1,1 +1,1 @@
-This guide is for Smash Soda 4.0.0, which is almost ready...(sorry for wait!)
+This wiki is maintained by MickeyUK and 8-Bit
