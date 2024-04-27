@@ -24,3 +24,4 @@ You can customize the look and behaviour of the overlay with the new ```Overlay`
 ```CTRL+ALT+UP/DOWN``` will adjust the opacity.
 
 ```CTRL+SHIFT+PLUS``` will make everything bigger. ```CTRL+MINUS``` will shrink everything.
+(This will only work if the chatbox is on screen)
