@@ -4,7 +4,7 @@ Users can now create their own keyboard control profiles with chat commands! You
 !kb LLeft
 ```
 
-You will then be prompted to press the desired key.
+You will then be prompted to press the desired key. Note you will have to come out of the chat window before pressing!
 
 ```
 [ChatBot] MickeyUK, press the key you want to set for: LLeft
