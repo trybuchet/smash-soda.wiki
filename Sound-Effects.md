@@ -6,7 +6,7 @@ start off by going to your build folder and create a sub-folder named *custom* (
 In that folder, put all of your custom sound effects you would like to use in that folder
 
 Copy the file [_sfx-sample.json](_sfx-sample.json) from the previous directory and paste it to the custom folder you created
-before renaming the file to "_sfx.json"
+before renaming the file to "sfx.json"
 
 Open that file in notepad (right click file, open with, notepad/choose another app - notepad) Or with any .json file editor of your preference
 
