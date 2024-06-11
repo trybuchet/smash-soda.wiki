@@ -2,7 +2,7 @@
 
 ## When building in Visual Studio, I get an error telling me it can't find "SDL2.dll"
 
-Change "Debug" to "Release" in the dropdown menu on the build toolbar, then build Smash Soda again.
+_Change "Debug" to "Release" in the dropdown menu on the build toolbar, then build Smash Soda again._
 
 ## I cannot connect gamepads in Smash Soda
 
