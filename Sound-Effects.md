@@ -10,7 +10,7 @@ before renaming the file to "_sfx.json"
 
 Open that file in notepad (right click file, open with, notepad/choose another app - notepad) Or with any .json file editor of your preference
 
-Each of the sepereate sound effects added would look something like this:
+Each of the seperate sound effects added would look something like this:
 
 ```json
 {
