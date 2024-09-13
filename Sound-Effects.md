@@ -28,10 +28,10 @@ Copy and paste the code after the last } bracket (but do not paste it after the 
 
 Save the file after editing and the sound effects should be able to be used
 
-# User entering and exiting room
-Luckily this doesn't require any tedious code editing (now you know the true pain of MickeyUK's suffering)
+# Event sounds
 
-In the SFX folder (outside the custom folder) place your sound effect files and reame the files to these name exactly:
+In the SFX folder (outside the custom folder) place your sound effect files (in wav format) and name the files exactly:
 
 "new_guest" - For guests entering the room
 "guest_leave" - For guests leaving
+"new_message" - When a new message is received (when unfocused). Needs enabling in settings.
