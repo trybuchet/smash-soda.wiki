@@ -33,5 +33,7 @@ Save the file after editing and the sound effects should be able to be used
 In the SFX folder (outside the custom folder) place your sound effect files (in wav format) and name the files exactly:
 
 "new_guest" - For guests entering the room
+
 "guest_leave" - For guests leaving
+
 "new_message" - When a new message is received (when unfocused). Needs enabling in settings.
