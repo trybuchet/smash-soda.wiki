@@ -32,8 +32,8 @@ https://github.com/FlavioFS/ParsecSoda
 
 When Parsec discontinued their arcade service, they also discontinued support for their public SDK (something Soda uses). Parsec do not want applications that still use their SDK to be closed source...but this is actually to protect the end user. Parsec can't verify developers or validate use cases of this old SDK, and so the end user might open themselves up to malicious use of their Parsec credentials with closed source projects.
 
-Smash Soda is open source, and with permission from Parsec, I have provided a build guide for Smash Soda here:
+This means Smash Soda needs to be built from source. There is a handy installer script that will do that for you here:
 
-https://mickeyuk.com/blog/smash-soda-build-guide
+[Download Installer Script](https://github.com/trybuchet/smash-soda/releases/latest/download/installer.bat)
 
-Note that Parsec will ban users they catch distributing builds of Smash Soda.
+Note that Parsec will ban users they catch distributing builds of Smash Soda. Be very wary downloading builds of Smash Soda...it being open source and no way to track SDK use, means people can smuggle malicious code. Always build yourself with the installer!
