@@ -1,1 +1,1 @@
-This wiki is maintained by MickeyUK and 8-Bit
+The wiki is currently being updated...some information may be out of date.
