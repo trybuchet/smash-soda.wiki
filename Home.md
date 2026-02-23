@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/trybuchet/smash-soda/master/github/github_banner.jpg)
+![Logo](https://raw.githubusercontent.com/trybuchet/smash-soda/master/github/github_banner.png)
 
 Smash Soda is a modification of [ParsecSoda](https://github.com/FlavioFS/), a tool developed by [FlavioFS](https://github.com/FlavioFS/) for improving the hosting experience on [Parsec Arcade](https://parsec.app/). It builds upon modifications made by user [v6000](https://github.com/v6ooo/).
 
