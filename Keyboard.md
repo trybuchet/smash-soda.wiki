@@ -14,27 +14,27 @@ Here is a full list of the buttons you can set:
 
 | Button Codes    | Default Key |
 | --------        | --------    |
-| LLeft |         | A           |
-| LRight |        | D           |
-| LUp |           | W           |
-| LDown |         | S           |
-| RLeft |         | LEFT        |
-| RRight |        | RIGHT       |
-| RUp |           | UP          |
-| RDown |         | DOWN        |
-| DLeft |         | NUMPAD 4    |
-| DRight |        | NUMPAD 6    |
-| DUp |           | NUMPAD 8    |
-| DDown |         | NUMPAD 2    |
-| A |             | L           |
-| B |             | O           |
-| X |             | K           |
-| Y |             | I           |
-| LB |            | Q           |
-| RB |            | P           |
-| LT |            | F           |
-| RT |            | J           |
-| Back |          | BACKSPACE   |
-| Start |         | ENTER       |
-| LThumb |        | C           |
-| RThumb |        | M           |
+| LLeft          | A           |
+| LRight         | D           |
+| LUp          | W           |
+| LDown        | S           |
+| RLeft       | LEFT        |
+| RRight      | RIGHT       |
+| RUp        | UP          |
+| RDown        | DOWN        |
+| DLeft        | NUMPAD 4    |
+| DRight       | NUMPAD 6    |
+| DUp        | NUMPAD 8    |
+| DDown        | NUMPAD 2    |
+| A          | L           |
+| B              | O           |
+| X              | K           |
+| Y              | I           |
+| LB             | Q           |
+| RB             | P           |
+| LT             | F           |
+| RT             | J           |
+| Back           | BACKSPACE   |
+| Start          | ENTER       |
+| LThumb         | C           |
+| RThumb         | M           |
