@@ -12,29 +12,29 @@ You will then be prompted to press the desired key. Note you will have to come o
 
 Here is a full list of the buttons you can set:
 
-| Button Codes    |
-| --------        |
-| LLeft |
-| LRight |
-| LUp |
-| LDown |
-| RLeft |
-| RRight |
-| RUp |
-| RDown |
-| DLeft |
-| DRight |
-| DUp |
-| DDown |
-| A |
-| B |
-| X |
-| Y |
-| LB |
-| RB |
-| LT |
-| RT |
-| Back |
-| Start |
-| LThumb |
-| RThumb |
+| Button Codes    | Default Key |
+| --------        | --------    |
+| LLeft |         | A           |
+| LRight |        | D           |
+| LUp |           | W           |
+| LDown |         | S           |
+| RLeft |         | LEFT        |
+| RRight |        | RIGHT       |
+| RUp |           | UP          |
+| RDown |         | DOWN        |
+| DLeft |         | NUMPAD 4    |
+| DRight |        | NUMPAD 6    |
+| DUp |           | NUMPAD 8    |
+| DDown |         | NUMPAD 2    |
+| A |             | L           |
+| B |             | O           |
+| X |             | K           |
+| Y |             | I           |
+| LB |            | Q           |
+| RB |            | P           |
+| LT |            | F           |
+| RT |            | J           |
+| Back |          | BACKSPACE   |
+| Start |         | ENTER       |
+| LThumb |        | C           |
+| RThumb |        | M           |
